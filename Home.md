@@ -6,5 +6,7 @@ https://reinuratsatalu.ee/
 
 gathering information...
 
-Kiire konsultatsiooniga sain teada, et voiks olla ka kalendrifunktsioon trennis kaivatele lastele, et nad saaksid naha millal om nende trennid ja saaksid seal ka kohe ennast kirja panna, et trenni labiviija teaks arvestada hobustega ja koige muuga vastavalt.
+Kiire konsultatsiooniga sain teada, et voiks olla ka kalendrifunktsioon trennis kaivatele lastele, et nad saaksid naha millal om nende trennid, voistlused ja muud uritused.
+
+hakanud tegelema disaini labiraakimistega.
 
